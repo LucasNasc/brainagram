@@ -83,7 +83,6 @@ defmodule Brainagram.Domain.Diagramming.Dsl.ParserTest do
       assert [%Edge{from: "api-gateway", to: "db", arrow: :return, label: "ok"}] =
                ast.steps |> Enum.flat_map(& &1.items)
     end
-
   end
 
   describe "blocos" do

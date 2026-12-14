@@ -10,6 +10,12 @@ one of the sections *Added*, *Changed*, *Deprecated*, *Removed*, *Fixed* or
 
 ## [Unreleased]
 
+### Fixed
+
+- An arrow written without spaces (`a-->b`, `api-gateway-->db`) is read as
+  `-->` between `a` and `b`, instead of a node named `a-` and a `->` arrow
+  (thanks @Caio13Vinni).
+
 ## [0.3.0] - 2026-10-27
 
 ### Added
